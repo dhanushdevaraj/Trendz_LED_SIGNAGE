@@ -1,0 +1,258 @@
+{
+  "meta": {
+    "title": "tReNdZ – LED Signage & Flex Printing | Dharmapuri",
+    "description": "tReNdZ – Creative LED Sign Boards, 3D Letter Sign Boards, Acrylic Sign Boards, Flex Printing, Shop Name Boards and Custom Signage Designs in Dharmapuri, Tamil Nadu."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "services": "Our Services",
+    "works": "Our Works",
+    "customers": "Happy Customers",
+    "contact": "Contact Us",
+    "getQuote": "Get a Quote",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu"
+  },
+  "hero": {
+    "badge": "Dharmapuri's Creative Signage Studio",
+    "heading": "MAKE YOUR BRAND IMPOSSIBLE TO IGNORE",
+    "subheading": "Creative LED Sign Boards & Professional Flex Printing Solutions.",
+    "description": "Crafted in Dharmapuri with vibrant illumination, bold typography, and custom visual impact that turns passersby into loyal customers.",
+    "ctaPrimary": "Explore Our Designs",
+    "ctaSecondary": "Contact Us",
+    "ctaQuote": "Get a Quote",
+    "referenceTag": "Signature Storefront",
+    "referenceCaption": "Our iconic illuminated tReNdZ studio board on Railway Station Road, Dharmapuri",
+    "highlights": [
+      { "value": "100%", "label": "Custom Visual Craft" },
+      { "value": "TN 29", "label": "Dharmapuri & Nearby" },
+      { "value": "EN + தமிழ்", "label": "Bilingual Signage" }
+    ]
+  },
+  "about": {
+    "eyebrow": "About Us",
+    "heading": "Bringing Your Ideas to Light",
+    "description": "Welcome to tReNdZ, your creative destination for LED Signage and Flex Printing in Dharmapuri. We focus on transforming business ideas into attractive visual displays that help brands stand out. From eye-catching signboards to creative printing solutions, we help bring your vision to life.",
+    "secondary": "Every signboard we craft — whether for a bustling bakery, a medical clinic, a fashion parlour, or a landmark civic installation like I ❤️ TN 29 — is designed to command attention both day and night.",
+    "studioTitle": "Rooted in Creativity. Built for Visibility.",
+    "studioPoints": [
+      "Custom Tamil & English lettering tailored to your brand personality",
+      "Hands-on workshop fabrication & on-site installation by our own team",
+      "Bright day-and-night presence designed for busy Dharmapuri streets"
+    ],
+    "cta": "Discuss Your Signboard"
+  },
+  "services": {
+    "eyebrow": "Our Services",
+    "heading": "Signage & Printing Built to Stand Out",
+    "subheading": "From glowing storefront displays to vibrant promotional flex banners, choose a category to start your custom enquiry.",
+    "enquireBtn": "Enquire Now",
+    "editableHint": "All service descriptions are modular and easy to update as your shop grows.",
+    "items": [
+      {
+        "id": "led-sign-boards",
+        "title": "LED Sign Boards",
+        "shortDesc": "Vibrant illuminated boards designed to keep your storefront bright, welcoming, and unmistakable from afar.",
+        "tag": "High Visibility"
+      },
+      {
+        "id": "3d-letter-sign-boards",
+        "title": "3D Letter Sign Boards",
+        "shortDesc": "Raised dimensional lettering in English and Tamil that gives shops, hospitals, and showrooms a bold premium presence.",
+        "tag": "Dimensional Craft"
+      },
+      {
+        "id": "acrylic-sign-boards",
+        "title": "Acrylic Sign Boards",
+        "shortDesc": "Sleek glossy acrylic displays with crisp edge-lit or backlit finishes ideal for clinics, offices, and boutiques.",
+        "tag": "Modern Finish"
+      },
+      {
+        "id": "flex-printing",
+        "title": "Flex Printing",
+        "shortDesc": "Colorful, sharp flex banners and promotional displays tailored for grand openings, offers, and local events.",
+        "tag": "Vibrant Print"
+      },
+      {
+        "id": "shop-name-boards",
+        "title": "Shop Name Boards",
+        "shortDesc": "Complete storefront name boards built to match your building facade and attract everyday street traffic.",
+        "tag": "Storefront Essential"
+      },
+      {
+        "id": "business-advertising-boards",
+        "title": "Business Advertising Boards",
+        "shortDesc": "Eye-catching commercial boards and directional displays that promote your services clearly across town.",
+        "tag": "Brand Reach"
+      },
+      {
+        "id": "custom-signage-designs",
+        "title": "Custom Signage Designs",
+        "shortDesc": "Bespoke creative layouts, mascot cutouts, landmark installations, and artistic boards crafted from scratch.",
+        "tag": "Bespoke Studio"
+      }
+    ]
+  },
+  "works": {
+    "eyebrow": "Our Works",
+    "heading": "Real Installations by the tReNdZ Team",
+    "subheading": "Browse actual signboards, 3D lettering, backlit displays, and custom landmark installations crafted for businesses and institutions across Dharmapuri.",
+    "viewDetails": "View Project",
+    "closeModal": "Close preview",
+    "enquireSimilar": "Enquire Similar Design",
+    "teamBadge": "Crafted by tReNdZ Team",
+    "categories": {
+      "all": "All Works",
+      "led": "LED Sign Boards",
+      "3d": "3D Lettering",
+      "acrylic": "Acrylic & Glow",
+      "flex": "Flex & Banners",
+      "shop": "Shop Name Boards",
+      "custom": "Custom Displays"
+    }
+  },
+  "customers": {
+    "eyebrow": "Happy Customers & Suggestions",
+    "heading": "Trusted by Local Brands Across Dharmapuri",
+    "subheading": "Every project in our gallery is a real shop, clinic, civic landmark, or showroom brought to life with the tReNdZ team.",
+    "highlightsTitle": "Client Stories & Pride Projects",
+    "suggestionsTitle": "tReNdZ Studio Suggestions for Your Business",
+    "suggestionsSubtitle": "Not sure which signboard fits your space? Here are our practical recommendations for Dharmapuri shop owners:",
+    "suggestionCta": "Get Free Design Advice",
+    "testimonials": [
+      {
+        "client": "The Dental Studio",
+        "location": "Dharmapuri",
+        "work": "3D Illuminated Facade & Reception Wall Sign",
+        "quote": "Clean, calm, and unmistakably visible — both our exterior Tamil-English board and warm backlit reception wall give patients instant confidence."
+      },
+      {
+        "client": "Narsuvai Sweets & O2 Sweets",
+        "location": "Dharmapuri",
+        "work": "Bright Storefront & Backlit Brand Boards",
+        "quote": "Food businesses need warmth and appetite appeal. The glowing lettering helps families spot our sweet shop easily even late in the evening."
+      },
+      {
+        "client": "Smart Mobiles & Le Queen's Parlour",
+        "location": "Dharmapuri",
+        "work": "Multi-Color LED & Magenta Halo Signage",
+        "quote": "Our storefront looks vibrant and modern at night. Customers literally recognize the glow from down the street."
+      }
+    ],
+    "suggestions": [
+      {
+        "title": "Pair Tamil + English on Main Roads",
+        "desc": "Like our The Dental Studio and SDAT Swimming Pool projects, bilingual lettering connects immediately with every local customer and visitor."
+      },
+      {
+        "title": "Add Warm Halo or Edge Glow for Evenings",
+        "desc": "Most Dharmapuri shopping peaks between 6 PM and 9:30 PM. Backlit LED or halo letters keep your store active long after sunset."
+      },
+      {
+        "title": "Use Custom Cutouts & Landmark Boards for Selfies",
+        "desc": "Distinctive 3D installations (like I ❤️ TN 29 or character cutouts) turn your storefront or venue into a memorable photo spot."
+      },
+      {
+        "title": "Combine a Permanent 3D Board with Seasonal Flex",
+        "desc": "Keep a signature acrylic or 3D shop name board as your anchor, and swap fresh flex banners for festival offers and launches."
+      }
+    ]
+  },
+  "whyChoose": {
+    "eyebrow": "Why Choose Us?",
+    "heading": "Why Businesses Choose tReNdZ",
+    "subheading": "A creative signage partner right here on Railway Station Road, committed to making your business impossible to miss.",
+    "reasons": [
+      {
+        "title": "Creative & Attractive Designs",
+        "desc": "Bold color harmony, artistic layouts, and balanced typography inspired by modern visual branding."
+      },
+      {
+        "title": "Customized Signage Solutions",
+        "desc": "Every shop front is unique — we tailor dimensions, colors, Tamil/English fonts, and styles to fit your space."
+      },
+      {
+        "title": "Eye-Catching Visual Presentation",
+        "desc": "Designed for crisp readability in bright daylight and radiant LED glow after dark."
+      },
+      {
+        "title": "Multiple Signage & Printing Options",
+        "desc": "Everything under one roof: LED boards, 3D letters, acrylic displays, flex printing, and custom cutouts."
+      },
+      {
+        "title": "Local Business Support in Dharmapuri",
+        "desc": "Direct consultation, workshop previews, and dedicated on-site installation by our Dharmapuri team."
+      }
+    ]
+  },
+  "hours": {
+    "eyebrow": "Business Working Hours",
+    "heading": "Visit Us Any Day of the Week",
+    "subheading": "Drop by our Railway Station Road workshop to view material samples and discuss your board.",
+    "statusOpen": "Open Now",
+    "statusClosed": "Currently Closed",
+    "todayLabel": "Today",
+    "days": [
+      { "key": "monday", "name": "Monday", "time": "9:30 AM – 9:30 PM" },
+      { "key": "tuesday", "name": "Tuesday", "time": "9:30 AM – 9:30 PM" },
+      { "key": "wednesday", "name": "Wednesday", "time": "9:30 AM – 9:30 PM" },
+      { "key": "thursday", "name": "Thursday", "time": "9:30 AM – 9:30 PM" },
+      { "key": "friday", "name": "Friday", "time": "9:30 AM – 9:30 PM" },
+      { "key": "saturday", "name": "Saturday", "time": "9:30 AM – 9:30 PM" },
+      { "key": "sunday", "name": "Sunday", "time": "9:00 AM – 9:30 PM" }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact Us",
+    "heading": "Let's Light Up Your Brand",
+    "subheading": "Call, message on WhatsApp, or send your requirement below — our Dharmapuri team will get back to you promptly.",
+    "businessName": "tReNdZ – LED Signage & Flex Printing",
+    "phoneLabel": "Phone / Enquiry",
+    "altPhoneLabel": "Alternate Number",
+    "addressLabel": "Workshop & Studio Address",
+    "addressLines": [
+      "Railway Station Road,",
+      "Dharmapuri,",
+      "Tamil Nadu – 636701, India."
+    ],
+    "callNow": "Call 09952878837",
+    "whatsappBtn": "WhatsApp Enquiry",
+    "whatsappNote": "Opens WhatsApp with your enquiry details (subject to WhatsApp availability).",
+    "mapsBtn": "Open in Google Maps",
+    "mapTitle": "tReNdZ Sign Board Location on Google Maps",
+    "form": {
+      "title": "Request a Custom Quote",
+      "subtitle": "Tell us what kind of signboard or flex printing you need.",
+      "nameLabel": "Your Name",
+      "namePlaceholder": "Enter your full name",
+      "phoneLabel": "Phone Number",
+      "phonePlaceholder": "e.g., 9952878837",
+      "serviceLabel": "Service Required",
+      "servicePlaceholder": "Select a signage or printing service",
+      "messageLabel": "Message / Shop Details",
+      "messagePlaceholder": "Share your shop name, approximate board size, or design idea...",
+      "submitBtn": "Send Enquiry",
+      "sendViaWhatsapp": "Send Directly on WhatsApp",
+      "resetBtn": "Send Another Enquiry",
+      "successTitle": "Enquiry Ready & Recorded!",
+      "successDesc": "Thank you! Your enquiry details have been validated. You can also tap below to send it directly to our WhatsApp or call us right away.",
+      "errors": {
+        "nameRequired": "Please enter your name (at least 2 characters).",
+        "phoneRequired": "Please enter your phone number.",
+        "phoneInvalid": "Please enter a valid 10-digit mobile number.",
+        "serviceRequired": "Please select the service you need.",
+        "messageRequired": "Please enter a short message about your requirement (at least 10 characters)."
+      }
+    }
+  },
+  "footer": {
+    "tagline": "LED Signage & Flex Printing",
+    "description": "Transforming storefronts and business identities across Dharmapuri with vibrant LED signage, 3D lettering, and custom flex printing.",
+    "quickLinksTitle": "Quick Links",
+    "servicesTitle": "Services",
+    "contactTitle": "Reach Us",
+    "mapsLink": "View on Google Maps",
+    "copyright": "© 2026 tReNdZ. All Rights Reserved."
+  }
+}
